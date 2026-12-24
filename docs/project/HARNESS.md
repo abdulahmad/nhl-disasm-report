@@ -21,7 +21,7 @@ Last updated: 2026-11-03 (branch-only rule).
 ## 2. Ground rules
 
 * **Credit.** Every asm repo's AGENTS.md has a "For AI agents: derivative work and credit" section. Any port, mod or fork
-  carries the credit near the top of its README and in every release. Add it first.
+  carries the credit in its README and in every release. Add it first.
 * **ROMs and EXEs** never go into a repo that doesn't already hold them. They are in EA-NHL-Disassembly-Project
   (`NHL94-Genesis/nhl94retail.bin`, `NHL94-SNES/NHL '94 (USA).sfc`, `NHL93-*`, `NHL95-Genesis/`, ...); NHL95PC commits its own `HOCKEY.EXE`.
 * **`main` stays byte-exact** in the asm repos (MATCH). NHL92Genesis is not edited.
